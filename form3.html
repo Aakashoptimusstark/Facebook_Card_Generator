@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+  <link rel="stylesheet" href="form3.css">
+</head>
+
+<body>
+  <h2></h2>
+  <div class="show">
+    <div class="contain">
+      <div class="slider">
+
+        <div class="slide">
+          <img src="image/ssl2.webp" alt="">
+        </div>
+
+        <div class="slide">
+          <img src="image/ssl4.jpg" alt="">
+        </div>
+        <div class="slide">
+          <img src="image/ssl5.jpeg" alt="">
+        </div>
+        <div class="slide">
+          <img src="image/ssl10.jpeg" alt="">
+        </div>
+        <div class="slide">
+          <img src="image/ssl7.jpeg" alt="">
+        </div>
+        <div class="slide">
+          <img src="image/ssl8.jpeg" alt="">
+        </div>
+        <div class="slide">
+          <img src="image/ssl9.jpeg" alt="">
+        </div>
+        <div class="slide">
+          <img src="image/ssl6.jpeg" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  </div>
+  <form action="">
+    <div id="logo"><img src=".\image\head.png" alt=""></div>
+    <lebel><b>Create your Facebook Card</b></label>
+      <input type="text" id="name" placeholder="Enter your fullname" required>
+      <div id="hide">
+        <br>
+        <small>Your name should bhi grather than 2 charater</small>
+      </div>
+      <br>
+      <input id="user" type="text" placeholder="Enter your username" required>
+      <br>
+      <div id="Uerror">
+        <small>Wrong user Please enter valid username</small>
+      </div>
+      <input id="email" type="email" placeholder="Enter your email" required>
+
+      <div id="Eerror">
+        <small>Wrong Email Please enter valid email</small>
+      </div>
+      <br>
+      <input type="tel" minlength="10" maxlength="10" placeholder="Enter your phone number" required>
+      <br>
+      <textarea placeholder="Enter your address" required></textarea>
+      <br>
+      <input type="date" placeholder="Enter your DOB" required><span> DOB</span>
+      <br>
+      <select required>
+        <option value="" disabled selected>Select your Gender</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+      </select> Gender
+      <br>
+      <input id="pass" minlength="6" maxlength="12" type="password" placeholder="Enter your password" required>
+      <br>
+      <input id="repass" minlength="6" maxlength="12" type="password" placeholder="Re-Enter your password" required>
+      <br>
+      <div id="Perror">
+        <small>your pass ward must me same</small>
+      </div>
+      <br>
+
+      <button type="submit">Create your Card</button>
+  </form>
+  <div><img id="cur" src="./image/image.png" alt=""></div>
+  <script src="form3.js"></script>
+</body>
+
+</html>

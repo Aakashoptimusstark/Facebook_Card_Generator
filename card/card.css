@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  /* height: 100%; */
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+  /* display: flex; */
+  /* justify-content: center; */
+  /* align-items: center; */
+  font-family: Arial, sans-serif;
+  /* background: linear-gradient(135deg, #2b40a0, #764ba2); */
+}
+
+.bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(33, 25, 25, 0.442);
+  border-radius: 10px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 20px;
+  /* text-align: center; */
+  color: rgb(147, 230, 243);
+  width: 300px;
+}
+
+.details p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+
+h2 {
+  color: rgb(252, 252, 253);
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+h3 {
+  color: rgb(41, 194, 49);
+  /* text-align: center; */
+  margin-bottom: 20px;
+  font-size: 17px;
+}
+
+img {
+  margin-top: 2px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 15%;
+  border-radius: 15px;
+}
+
+/* for mobile */
+@media (max-width: 600px) {
+  .container {
+    width: 95%;
+    /* pura screen cover kare */
+    padding: 15px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  .details p {
+    font-size: 12px;
+  }
+
+  #logo img {
+    max-width: 80px;
+    /* chhota ho jaye */
+    width: 50%;
+  }
+}
